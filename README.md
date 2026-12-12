@@ -6,6 +6,8 @@
 
 Sette **25 ünite**, **3 bitirme projesi**, **1.123 kod örneği** ve **217 alıştırma** var. Üniteleri sırayla takip edin; her biri öncekilerin üzerine kurulur.
 
+> 🌐 **Etkileşimli sürüm:** Bu eğitimi çalıştırılabilir örnekler, alıştırmalar, derleyici hata rehberi ve ilerleme takibiyle [**behcet.tr/edu/rust**](https://behcet.tr/edu/rust) adresinde de okuyabilirsiniz. PDF'ler çevrimdışı okumak içindir.
+
 > 📘 Başlamak için [**Kurs rehberi (Index.pdf)**](pdf/Index.pdf) dosyasını açın. İçindeki bağlantılar, PDF'ler aynı klasörde olduğu için çalışır.
 
 ## İçindekiler
@@ -80,6 +82,8 @@ Sette **25 ünite**, **3 bitirme projesi**, **1.123 kod örneği** ve **217 alı
 git clone https://github.com/taskhostw/sifirdan-rust.git
 cd sifirdan-rust/pdf
 ```
+
+Etkileşimli sürüm: <https://behcet.tr/edu/rust>
 
 PDF'leri `pdf/` klasöründe birlikte tutun; Index.pdf'teki bağlantılar bu sayede çalışır.
 
