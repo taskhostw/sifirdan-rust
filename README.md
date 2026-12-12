@@ -1,6 +1,6 @@
 # 🦀 Sıfırdan Rust
 
-**Hiç bilmeden başlayıp gerçek araçlar yazmaya kadar** — Türkçe Rust eğitim seti.
+**Hiç bilmeden başlayıp gerçek araçlar yazmaya kadar** tamamen Türkçe Rust eğitim seti.
 
 ![Ünite](https://img.shields.io/badge/ünite-25-orange) ![Bitirme](https://img.shields.io/badge/bitirme%20projesi-3-blue) ![Dil](https://img.shields.io/badge/dil-Türkçe-red) ![Format](https://img.shields.io/badge/format-PDF-lightgrey)
 
