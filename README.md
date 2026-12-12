@@ -87,6 +87,10 @@ Etkileşimli sürüm: <https://behcet.tr/edu/rust>
 
 PDF'leri `pdf/` klasöründe birlikte tutun; Index.pdf'teki bağlantılar bu sayede çalışır.
 
+## Lisans
+
+© 2026 Behçet Akbulut. Tüm hakları saklıdır. İçerik yazarın izni olmadan kopyalanamaz, dağıtılamaz veya değiştirilemez. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
+
 ## Yazar
 
 **Behçet Akbulut** · [behcet.tr](https://behcet.tr) · [LinkedIn](https://linkedin.com/in/behcet-akbulut)
